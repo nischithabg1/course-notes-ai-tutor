@@ -1,0 +1,4 @@
+question,expected_source,expected_page,retrieved_source,correct
+What is the leave policy?,Policy.pdf,6,,
+How is attendance calculated?,Handbook.pdf,11,,
+Who is the company CEO?,Not available,N/A,,
